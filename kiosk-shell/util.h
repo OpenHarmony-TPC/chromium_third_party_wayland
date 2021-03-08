@@ -28,19 +28,7 @@
 #include <stdint.h>
 
 struct weston_compositor;
-struct weston_layer;
-struct weston_output;
 struct weston_surface;
-struct weston_view;
-
-struct weston_output *
-get_default_output(struct weston_compositor *compositor);
-
-struct weston_output *
-get_focused_output(struct weston_compositor *compositor);
-
-void
-center_on_output(struct weston_view *view, struct weston_output *output);
 
 struct weston_view *
 create_colored_surface(struct weston_compositor *compositor,
