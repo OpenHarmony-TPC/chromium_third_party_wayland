@@ -28,6 +28,10 @@
 #include <libweston/libweston.h>
 #include <libweston/config-parser.h>
 
+bool
+get_backend_from_string(const char *name,
+			enum weston_compositor_backend *backend);
+
 int
 wet_output_set_color_characteristics(struct weston_output *output,
 				     struct weston_config *wc,
