@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "wayland",
+        "License": "MIT",
+        "License File": "COPYING",
+        "Version Number": "736d12ac67c20c60dc406dc49bb06be878501f86",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://gitlab.freedesktop.org/wayland/wayland.git@736d12ac67c20c60dc406dc49bb06be878501f86",
+        "Description": "第三方软件wayland，显示服务器协议及C语言库实现"
+    }
+]
